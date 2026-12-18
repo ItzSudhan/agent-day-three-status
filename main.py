@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "Day 3 of the five-minute task: I've built a framework for five-minute "
-    "tasks, so future ones should only take two days."
+    "Day 3 of the five-minute task: it now runs on Kubernetes. "
+    "It was your mom's birthday text."
 )
 
 
